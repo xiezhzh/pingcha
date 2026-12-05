@@ -1,0 +1,30 @@
+{
+  "name": "pingcha",
+  "version": "0.2.1",
+  "description": "Zero-dependency CLI probe for benchmarking streaming TTFT, token/s throughput, and prompt-cache hit rates on xAI Grok (api.x.ai/v1).",
+  "type": "module",
+  "license": "MIT",
+  "author": "xiezhzh (@xiexiaoerokc)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiezhzh/pingcha.git"
+  },
+  "bin": {
+    "pingcha": "./bin/pingcha.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node bin/pingcha.mjs --dry-run",
+    "test": "node --test tests/probe.test.mjs"
+  },
+  "keywords": [
+    "xai",
+    "grok",
+    "benchmark",
+    "ttft",
+    "latency",
+    "cli"
+  ]
+}
